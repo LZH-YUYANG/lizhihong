@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zhihong Li 李智宏 | Vehicle Dynamics &amp; Control</title>
-<meta name="description" content="Zhihong Li, School of Automotive Engineering, Yancheng Institute of Technology. Vehicle dynamics, suspension control and magnetorheological dampers.">
+<meta name="description" content="Zhihong Li, PhD, Lecturer in the School of Automotive Engineering at Yancheng Institute of Technology. Vehicle dynamics, suspension control and magnetorheological dampers.">
 <style>
 *{box-sizing:border-box}
 :root{--ink:#122e40;--blue:#006967;--light:#e2ebe8;--line:#cbd9d6;--small:#435e6a}
@@ -40,22 +40,50 @@ html[lang=en] [lang=zh-CN],html[lang=zh-CN] [lang=en]{display:none}
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:32px;padding:42px 0}.grid{grid-template-columns:1fr;gap:20px}figure{width:min(100%,480px);justify-self:center}h1{font-size:60px}h2{font-size:34px}.paper{grid-template-columns:1fr auto;gap:9px}.paper span:nth-child(2){grid-row:2;grid-column:1/-1}.paper strong{font-size:22px}header,nav{gap:14px}section{padding:34px 0}}
 @media(max-width:560px){.identity span{display:none}header,nav{font-size:14px;gap:11px}button{padding:5px 8px}h1{font-size:50px}h1 span{font-size:19px}.affiliation{font-size:16px}footer{gap:8px}body{font-size:16px}}
 @media(max-width:365px){h1 span{display:block;margin-top:8px}.identity svg{width:25px}nav{font-size:13px}}
+
+.role{color:var(--blue);font-size:18px;font-weight:650;margin:0 0 5px}
+.hero{padding:48px 0}
+.credentials{display:grid;grid-template-columns:1fr 1fr;gap:5%;margin:36px 0 0;padding-top:30px;border-top:1px solid var(--line)}
+.credentials p,.section-intro,.roles p{font-size:16px;color:var(--small);margin:9px 0;line-height:1.7}
+.credentials h3,.roles h3{margin:0 0 8px}
+.section-intro{max-width:76ch}
+h2{font-size:clamp(32px,3.6vw,42px)}
+h3.group{color:var(--blue);font-size:17px;letter-spacing:0;margin:30px 0 0;border-bottom:1px solid var(--line);padding-bottom:9px}
+.paper{grid-template-columns:74px minmax(0,1fr) auto;gap:14px;align-items:start}
+.paper .number{line-height:1.9}
+.paper strong{font-size:24px;margin-bottom:8px}
+.paper small{display:block;font-size:15px;line-height:1.6}
+.paper b{color:var(--ink);font-weight:650}
+.paper .rank{display:inline-block;font:600 12px/1.5 ui-monospace,monospace;color:var(--blue);background:#e6efea;padding:2px 6px;border-radius:3px;white-space:nowrap}
+.paper .doi{display:block;color:var(--blue);font-size:13px;margin-top:4px;overflow-wrap:anywhere}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:6%;border-top:0;border-bottom:1px solid var(--line)}
+.roles h2{font-size:32px}
+.roles ul{padding-left:20px;margin:16px 0 0;color:var(--small);font-size:16px}
+.roles li{margin-bottom:7px}
+.roles li::marker{color:var(--blue)}
+html[lang=zh-CN] h2{letter-spacing:0;font-size:30px}
+html[lang=zh-CN] .roles h2{font-size:26px}
+@media(max-width:850px){.credentials,.roles{grid-template-columns:1fr;gap:24px}.paper{grid-template-columns:minmax(0,1fr) auto;gap:5px}.paper .rank{margin-left:10px}.paper strong{font-size:21px}.hero{padding:34px 0}.identity span{display:none}}
+@media(max-width:560px){.identity{display:none}nav{width:100%;justify-content:space-between;gap:7px}header{padding:15px 0}nav a{font-size:clamp(12px,3.4vw,15px)}.role,.affiliation{font-size:16px}html[lang=zh-CN] nav a{font-size:14px}button{font-size:13px}.paper small{font-size:14px}}
+@media(max-width:385px){nav a{font-size:12px}html[lang=zh-CN] nav a{font-size:12px}nav{gap:4px}button{padding:4px 5px}.paper strong{font-size:20px}}
+@media print{nav,figure,.identity{display:none}.hero{display:block;padding:0}header,footer{display:none}h1{font-size:40px}.paper,.roles,article,.credentials{break-inside:avoid}.email{color:var(--ink);padding:0}.paper strong{font-size:17px}section,.paper{padding:14px 0}}
 </style>
 </head>
 <body>
 <header>
 <a class="identity" href="#profile" aria-label="Zhihong Li"><svg height="34" width="38" viewBox="0 0 38 34" aria-hidden="true"><path fill="none" stroke="#006967" stroke-width="3" d="M1 17h7L12 6l6 22L25 3l4 14h8"/></svg><span>Zhihong Li</span></a>
-<nav><a href="#research"><span lang="en">Research</span><span lang="zh-CN">研究方向</span></a><a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">代表论文</span></a><button hidden id="language" type="button">中文</button></nav>
+<nav><a href="#research"><span lang="en">Research</span><span lang="zh-CN">研究方向</span></a><a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">代表论文</span></a><a href="#service"><span lang="en">Reviewing</span><span lang="zh-CN">审稿</span></a><a href="#teaching"><span lang="en">Teaching</span><span lang="zh-CN">教学</span></a><button hidden id="language" type="button">中文</button></nav>
 </header>
 <main>
 <div class="hero" id="profile">
 <div>
 <div class="label"><span lang="en">Vehicle dynamics &amp; control</span><span lang="zh-CN">车辆动力学与控制</span></div>
 <h1>Zhihong Li <span>李智宏</span></h1>
+<p class="role"><span lang="en">Lecturer · PhD</span><span lang="zh-CN">讲师 · 博士</span></p>
 <div lang="en"><p class="affiliation">School of Automotive Engineering<br>Yancheng Institute of Technology</p>
-<p class="bio">I study how suspension systems can improve ride comfort while keeping the tyres in contact with the road. My work includes controlling vehicle body height with magnetorheological dampers and tuning active suspension controllers.</p></div>
+<p class="bio">I study how suspension systems can improve ride comfort while maintaining tyre contact with the road. I use magnetorheological dampers to adjust vehicle body height and develop control strategies for active suspensions.</p></div>
 <div lang="zh-CN"><p class="affiliation">盐城工学院 · 汽车工程学院</p>
-<p class="bio">我研究如何通过悬架控制，在改善乘坐舒适性的同时保持轮胎与路面的良好接触。主要工作包括利用磁流变减振器调节车身高度，以及优化主动悬架控制器参数。</p></div>
+<p class="bio">我的研究聚焦车辆动力学与悬架控制，主要利用磁流变减振器调节车身高度，优化主动悬架控制策略，以兼顾乘坐舒适性和轮胎接地性能。</p></div>
 <div class="links"><a class="email" href="mailto:lizh@ycit.edu.cn">lizh@ycit.edu.cn</a><a href="https://orcid.org/0009-0005-6022-3913">ORCID ↗</a><a href="https://auto.ycit.edu.cn/"><span lang="en">School</span><span lang="zh-CN">学院网站</span> ↗</a></div>
 </div>
 <figure>
@@ -87,11 +115,67 @@ html[lang=en] [lang=zh-CN],html[lang=zh-CN] [lang=en]{display:none}
 <article><span class="number">02</span><div lang="en"><h3>Suspension control</h3><p>How different damping forces in compression and rebound can raise or lower the vehicle body.</p></div><div lang="zh-CN"><h3>悬架控制</h3><p>研究如何利用压缩与伸张行程的阻尼力差异调节车身高度。</p></div></article>
 <article><span class="number">03</span><div lang="en"><h3>Ride comfort</h3><p>How controller tuning affects body acceleration, tyre loads and available suspension travel.</p></div><div lang="zh-CN"><h3>乘坐舒适性</h3><p>分析控制器参数对车身加速度、轮胎载荷和悬架可用行程的影响。</p></div></article>
 </div>
+<div class="credentials">
+<article>
+<h3><span lang="en">Research projects</span><span lang="zh-CN">科研项目</span></h3>
+<div lang="en"><p>I have worked as both a project lead and a team member. These projects have received support from the National Natural Science Foundation of China, the Natural Science Foundation of Jiangsu Province, Jiangsu’s industry–university–research collaboration program and university start-up grants for high-level researchers in Jiangsu.</p></div>
+<div lang="zh-CN"><p>主持和参与国家自然科学基金、江苏省自然科学基金、江苏省产学研合作项目及江苏省高校高层次人才科研启动基金项目等。</p></div>
+</article>
+<article>
+<h3><span lang="en">Industry collaboration &amp; patents</span><span lang="zh-CN">产学研合作与专利</span></h3>
+<div lang="en"><p>In 2024, I was selected for Jiangsu Province’s Vice President for Science and Technology program. My contract research projects have received more than RMB 1 million in funding. I am a named inventor on five granted patents.</p></div>
+<div lang="zh-CN"><p>2024 年入选江苏省科技副总。横向科研项目累计到账经费超过 100 万元，获授权发明专利 5 项。</p></div>
+</article>
+</div>
 </section>
 <section id="publications">
 <h2><span lang="en">Selected publications</span><span lang="zh-CN">代表论文</span></h2>
-<a class="paper" href="https://doi.org/10.1177/14644193261479215"><span class="number">01</span><span><strong>Research on linear quadratic regulator control strategy for active suspensions based on improved multi-objective coati optimisation algorithm</strong><small>Proceedings of the Institution of Mechanical Engineers, Part K: Journal of Multi-body Dynamics</small></span><span class="number">DOI ↗</span></a>
-<a class="paper" href="https://doi.org/10.1177/10775463251412297"><span class="number">02</span><span><strong>Study on vehicle body height control using magnetorheological dampers</strong><small>Journal of Vibration and Control</small></span><span class="number">DOI ↗</span></a>
+<p class="section-intro"><span lang="en">I have published more than ten articles in Chinese and international journals. Five are first-author papers in SCI-indexed journals, including one in JCR Q1, three in Q2 and one in Q3.</span><span lang="zh-CN">累计在国内外期刊发表论文 10 余篇，其中以第一作者发表 SCI 论文 5 篇，包括 JCR 1 区 1 篇、2 区 3 篇、3 区 1 篇。</span></p>
+<h3 class="group"><span lang="en">First-author papers</span><span lang="zh-CN">第一作者论文</span></h3>
+<a class="paper" href="https://doi.org/10.1016/j.ymssp.2024.111818">
+<span class="number">2025 <span class="rank">JCR Q1</span></span>
+<span><strong>A novel method of vehicle height control utilizing semi-active actuator</strong><small><b>Zhihong Li</b>, Jialing Yao, Wenku Shi, Mingxia Fang</small><small><i>Mechanical Systems and Signal Processing</i> · 223, 111818</small><span class="doi">10.1016/j.ymssp.2024.111818</span></span>
+<span class="number" aria-hidden="true">DOI ↗</span>
+</a>
+<a class="paper" href="https://doi.org/10.1177/10775463251412297">
+<span class="number">2025 <span class="rank">JCR Q2</span></span>
+<span><strong>Study on vehicle body height control using magnetorheological dampers</strong><small><b>Zhihong Li</b>, Jialing Yao, Xin Xiong</small><small><i>Journal of Vibration and Control</i> · <span lang="en">Published online 26 December 2025</span><span lang="zh-CN">2025 年 12 月 26 日在线发表</span></small><span class="doi">10.1177/10775463251412297</span></span>
+<span class="number" aria-hidden="true">DOI ↗</span>
+</a>
+<a class="paper" href="https://doi.org/10.1177/10775463221112888">
+<span class="number">2023 <span class="rank">JCR Q2</span></span>
+<span><strong>Analysis of a novel methodology for shifting an isolated body based on nonlinear system vibration</strong><small><b>Zhihong Li</b>, Jialing Yao, Youlin Xu, Yunyi Jia</small><small><i>Journal of Vibration and Control</i> · 29(17–18), 4143–4154</small><span class="doi">10.1177/10775463221112888</span></span>
+<span class="number" aria-hidden="true">DOI ↗</span>
+</a>
+<a class="paper" href="https://doi.org/10.1371/journal.pone.0274108">
+<span class="number">2022 <span class="rank">JCR Q2</span></span>
+<span><strong>Research and application of a new method for adjusting the vehicle body height</strong><small><b>Zhihong Li</b>, Jialing Yao, Youlin Xu</small><small><i>PLOS ONE</i> · 17(10), e0274108</small><span class="doi">10.1371/journal.pone.0274108</span></span>
+<span class="number" aria-hidden="true">DOI ↗</span>
+</a>
+<a class="paper" href="https://doi.org/10.1007/s11012-022-01496-7">
+<span class="number">2022 <span class="rank">JCR Q3</span></span>
+<span><strong>Controlling the vertical shift of an isolated body based on the vibration of nonlinear systems with asymmetric damping forces</strong><small><b>Zhihong Li</b>, Jialing Yao, Youlin Xu</small><small><i>Meccanica</i> · 57(5), 1173–1191</small><span class="doi">10.1007/s11012-022-01496-7</span></span>
+<span class="number" aria-hidden="true">DOI ↗</span>
+</a>
+<h3 class="group"><span lang="en">Collaborative work</span><span lang="zh-CN">合作论文</span></h3>
+<a class="paper" href="https://doi.org/10.1177/14644193261479215">
+<span class="number">2026 </span>
+<span><strong>Research on linear quadratic regulator control strategy for active suspensions based on improved multi-objective coati optimisation algorithm</strong><small>Xin Xiong, Aohui Hua, <b>Zhihong Li</b>, Ping Ding, Jiakun Yan, Huanhuan Gao</small><small><i>Proceedings of the Institution of Mechanical Engineers, Part K: Journal of Multi-body Dynamics</i> · <span lang="en">Published online 20 August 2026</span><span lang="zh-CN">2026 年 8 月 20 日在线发表</span></small><span class="doi">10.1177/14644193261479215</span></span>
+<span class="number" aria-hidden="true">DOI ↗</span>
+</a>
+</section>
+<section class="roles">
+<div id="service">
+<h2><span lang="en">Peer review</span><span lang="zh-CN">期刊审稿</span></h2>
+<p><span lang="en">I serve as a reviewer for these and other journals.</span><span lang="zh-CN">担任下列期刊及其他学术期刊的审稿人。</span></p>
+<ul>
+<li><a href="https://www.sciencedirect.com/journal/information-sciences">Information Sciences ↗</a></li>
+<li><a href="https://journals.sagepub.com/home/PID">Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering ↗</a></li>
+</ul></div>
+<div id="teaching">
+<h2><span lang="en">Teaching</span><span lang="zh-CN">主讲课程</span></h2>
+<ul><li><span lang="en">Theory of Automobiles</span><span lang="zh-CN">汽车理论</span></li><li><span lang="en">Automotive Design</span><span lang="zh-CN">汽车设计</span></li><li><span lang="en">Automobile Construction</span><span lang="zh-CN">汽车构造</span></li><li><span lang="en">MATLAB Programming</span><span lang="zh-CN">MATLAB 程序设计</span></li><li><span lang="en">Vehicle Dynamics Control</span><span lang="zh-CN">车辆动力学控制技术</span></li></ul>
+</div>
 </section>
 </main>
 <footer><span>Zhihong Li · <span lang="en">Yancheng, Jiangsu, China</span><span lang="zh-CN">中国江苏盐城</span></span><a href="mailto:lizh@ycit.edu.cn">lizh@ycit.edu.cn</a></footer>
