@@ -67,12 +67,25 @@ html[lang=zh-CN] .roles h2{font-size:26px}
 @media(max-width:560px){.identity{display:none}nav{width:100%;justify-content:space-between;gap:7px}header{padding:15px 0}nav a{font-size:clamp(12px,3.4vw,15px)}.role,.affiliation{font-size:16px}html[lang=zh-CN] nav a{font-size:14px}button{font-size:13px}.paper small{font-size:14px}}
 @media(max-width:385px){nav a{font-size:12px}html[lang=zh-CN] nav a{font-size:12px}nav{gap:4px}button{padding:4px 5px}.paper strong{font-size:20px}}
 @media print{nav,figure,.identity{display:none}.hero{display:block;padding:0}header,footer{display:none}h1{font-size:40px}.paper,.roles,article,.credentials{break-inside:avoid}.email{color:var(--ink);padding:0}.paper strong{font-size:17px}section,.paper{padding:14px 0}}
+#background{display:grid;grid-template-columns:1fr 1fr;gap:6%;border-top:0;border-bottom:1px solid var(--line)}
+#background h2{font-size:32px;margin-bottom:25px}
+#background p{font-size:15px;color:var(--small)}
+.milestone{border-left:1px solid #acccc4;padding:0 0 24px 20px;position:relative}
+.milestone:last-child{padding-bottom:0}
+.milestone::before{content:"";position:absolute;width:9px;height:9px;top:5px;left:-5px;border-radius:50%;background:var(--blue)}
+.milestone h3{margin:3px 0 5px;font-size:18px}
+.dates{color:var(--blue);font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:970px){.identity span{display:none}}
+@media(max-width:850px){#background{grid-template-columns:1fr;gap:30px}#background h2{font-size:28px}nav{gap:12px}}
+@media(max-width:680px){.identity{display:none}nav{width:100%;justify-content:space-between;gap:7px}nav a{font-size:clamp(12px,2.75vw,14px)}}
+@media(max-width:510px){nav{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 4px;text-align:center}nav a,html[lang=zh-CN] nav a{font-size:14px}nav button{justify-self:center;min-width:65px}header{padding:12px 0}#background h2{font-size:27px}}
+@media print{#background{break-inside:avoid}}
 </style>
 </head>
 <body>
 <header>
 <a class="identity" href="#profile" aria-label="Zhihong Li"><svg height="34" width="38" viewBox="0 0 38 34" aria-hidden="true"><path fill="none" stroke="#006967" stroke-width="3" d="M1 17h7L12 6l6 22L25 3l4 14h8"/></svg><span>Zhihong Li</span></a>
-<nav><a href="#research"><span lang="en">Research</span><span lang="zh-CN">研究方向</span></a><a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">代表论文</span></a><a href="#service"><span lang="en">Reviewing</span><span lang="zh-CN">审稿</span></a><a href="#teaching"><span lang="en">Teaching</span><span lang="zh-CN">教学</span></a><button hidden id="language" type="button">中文</button></nav>
+<nav><a href="#research"><span lang="en">Research</span><span lang="zh-CN">研究方向</span></a><a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">代表论文</span></a><a href="#background"><span lang="en">Background</span><span lang="zh-CN">履历</span></a><a href="#service"><span lang="en">Reviewing</span><span lang="zh-CN">审稿</span></a><a href="#teaching"><span lang="en">Teaching</span><span lang="zh-CN">教学</span></a><button hidden id="language" type="button">中文</button></nav>
 </header>
 <main>
 <div class="hero" id="profile">
@@ -169,6 +182,17 @@ html[lang=zh-CN] .roles h2{font-size:26px}
 <span><strong>Research on linear quadratic regulator control strategy for active suspensions based on improved multi-objective coati optimisation algorithm</strong><small>Xin Xiong, Aohui Hua, <b>Zhihong Li</b>, Ping Ding, Jiakun Yan, Huanhuan Gao</small><small><i>Proceedings of the Institution of Mechanical Engineers, Part K: Journal of Multi-body Dynamics</i> · <span lang="en">Published online 20 August 2026</span><span lang="zh-CN">2026 年 8 月 20 日在线发表</span></small><span class="doi">10.1177/14644193261479215</span></span>
 <span class="number" aria-hidden="true">DOI ↗</span>
 </a>
+</section>
+<section id="background">
+<div><h2><span lang="en">Education</span><span lang="zh-CN">教育经历</span></h2>
+<div class="milestone"><div class="dates"><span lang="en">Sep 2018 – Dec 2022</span><span lang="zh-CN">2018.09 – 2022.12</span></div><h3><span lang="en">PhD in Mechanical Engineering</span><span lang="zh-CN">机械工程 · 博士</span></h3><p><span lang="en">Nanjing Forestry University<br>Advisor · Prof. Jialing Yao</span><span lang="zh-CN">南京林业大学<br>导师 · 姚嘉凌教授</span></p></div>
+<div class="milestone"><div class="dates"><span lang="en">Sep 2015 – Jun 2018</span><span lang="zh-CN">2015.09 – 2018.06</span></div><h3><span lang="en">Master’s degree in Vehicle Operation Engineering</span><span lang="zh-CN">载运工具运用工程 · 硕士</span></h3><p><span lang="en">Nanjing Forestry University<br>Advisor · Prof. Jialing Yao</span><span lang="zh-CN">南京林业大学<br>导师 · 姚嘉凌教授</span></p></div>
+<div class="milestone"><div class="dates"><span lang="en">Sep 2010 – Jun 2014</span><span lang="zh-CN">2010.09 – 2014.06</span></div><h3><span lang="en">Bachelor’s degree in Vehicle Engineering</span><span lang="zh-CN">车辆工程 · 学士</span></h3><p><span lang="en">Nanjing Forestry University</span><span lang="zh-CN">南京林业大学</span></p></div>
+</div>
+<div><h2><span lang="en">Professional experience</span><span lang="zh-CN">工作经历</span></h2>
+<div class="milestone"><div class="dates"><span lang="en">Dec 2022 – Present</span><span lang="zh-CN">2022.12 – 至今</span></div><h3><span lang="en">Lecturer</span><span lang="zh-CN">讲师</span></h3><p><span lang="en">School of Automotive Engineering<br>Yancheng Institute of Technology</span><span lang="zh-CN">盐城工学院 · 汽车工程学院</span></p></div>
+<div class="milestone"><div class="dates"><span lang="en">Sep 2014 – Mar 2015</span><span lang="zh-CN">2014.09 – 2015.03</span></div><h3><span lang="en">Product Development Engineer</span><span lang="zh-CN">工程师</span></h3><p><span lang="en">Product R&amp;D Department<br>YueBoo, Nanjing</span><span lang="zh-CN">南京越博动力股份有限公司 · 产品研发部</span></p></div>
+</div>
 </section>
 <section class="roles">
 <div id="service">
