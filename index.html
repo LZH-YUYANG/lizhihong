@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zhihong Li 李智宏 | Vehicle Dynamics &amp; Control</title>
+<meta name="description" content="Zhihong Li, School of Automotive Engineering, Yancheng Institute of Technology. Vehicle dynamics, suspension control and magnetorheological dampers.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122e40;--blue:#006967;--light:#e2ebe8;--line:#cbd9d6;--small:#435e6a}
+body{margin:0;background:#fbfbf8;color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+main,header,footer{width:min(1110px,89%);margin:auto}
+a,button{color:var(--blue);text-decoration:none;cursor:pointer}a:hover{text-decoration:underline;text-underline-offset:5px}a:focus-visible,button:focus-visible{outline:3px solid #da8520;outline-offset:4px}
+header,nav,.links,footer,.identity{display:flex;align-items:center;gap:24px}
+header,footer{justify-content:space-between;border-bottom:1px solid var(--line);padding:22px 0;font-size:15px}
+.identity{font: bold 20px Georgia,serif;gap:12px;color:var(--ink)}
+nav a{color:var(--ink)}button{background:transparent;border:1px solid #a4bcba;padding:6px 12px;border-radius:4px;font:inherit}
+h1,h2,h3,p,figure{margin:0}h1,h2,.paper strong{font:normal 42px/1.18 Georgia,'Times New Roman',serif;letter-spacing:-.035em}
+h1{font-size:clamp(63px,6.8vw,94px);margin:12px 0 18px}
+h1 span{font:normal 25px serif;color:var(--blue);letter-spacing:.09em;white-space:nowrap;display:inline-block}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:6%;align-items:center;padding:62px 0}
+.label,.number,figcaption{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.affiliation{font-weight:550;font-size:18px;line-height:1.55}
+.bio{margin:20px 0 26px;color:var(--small);max-width:58ch}
+.links{font-size:15px;font-weight:600;flex-wrap:wrap;gap:12px 24px}
+.email{color:white;background:var(--blue);padding:11px 17px;border-radius:4px}
+figure{background:#e9f1ee;border-radius:4px;overflow:hidden}
+figure svg{width:100%;display:block}
+figcaption{padding:14px 20px;border-top:1px solid var(--line);font-size:11px;text-align:center}
+section{border-top:1px solid var(--line);padding:42px 0 50px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:32px}
+h3{font-size:19px;line-height:1.4;margin:6px 0 12px;font-weight:620;letter-spacing:-.015em}
+.grid p,.paper small,footer{color:var(--small);font-size:15px}
+.paper{display:grid;grid-template-columns:68px 1fr auto;gap:16px;padding:25px 0;border-bottom:1px solid var(--line);align-items:baseline;color:var(--ink)}
+.paper strong{display:block;font-size:25px;letter-spacing:-.01em;line-height:1.32;margin-bottom:7px}
+.paper .number{font-size:15px;letter-spacing:.02em}.paper:hover{text-decoration:none}.paper:hover strong{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+#publications{padding-bottom:0}#publications h2{margin-bottom:10px}
+footer{border:0;padding:30px 0 48px;flex-wrap:wrap}
+html[lang=en] [lang=zh-CN],html[lang=zh-CN] [lang=en]{display:none}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:32px;padding:42px 0}.grid{grid-template-columns:1fr;gap:20px}figure{width:min(100%,480px);justify-self:center}h1{font-size:60px}h2{font-size:34px}.paper{grid-template-columns:1fr auto;gap:9px}.paper span:nth-child(2){grid-row:2;grid-column:1/-1}.paper strong{font-size:22px}header,nav{gap:14px}section{padding:34px 0}}
+@media(max-width:560px){.identity span{display:none}header,nav{font-size:14px;gap:11px}button{padding:5px 8px}h1{font-size:50px}h1 span{font-size:19px}.affiliation{font-size:16px}footer{gap:8px}body{font-size:16px}}
+@media(max-width:365px){h1 span{display:block;margin-top:8px}.identity svg{width:25px}nav{font-size:13px}}
+</style>
+</head>
+<body>
+<header>
+<a class="identity" href="#profile" aria-label="Zhihong Li"><svg height="34" width="38" viewBox="0 0 38 34" aria-hidden="true"><path fill="none" stroke="#006967" stroke-width="3" d="M1 17h7L12 6l6 22L25 3l4 14h8"/></svg><span>Zhihong Li</span></a>
+<nav><a href="#research"><span lang="en">Research</span><span lang="zh-CN">研究方向</span></a><a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">代表论文</span></a><button hidden id="language" type="button">中文</button></nav>
+</header>
+<main>
+<div class="hero" id="profile">
+<div>
+<div class="label"><span lang="en">Vehicle dynamics &amp; control</span><span lang="zh-CN">车辆动力学与控制</span></div>
+<h1>Zhihong Li <span>李智宏</span></h1>
+<div lang="en"><p class="affiliation">School of Automotive Engineering<br>Yancheng Institute of Technology</p>
+<p class="bio">I study how suspension systems can improve ride comfort while keeping the tyres in contact with the road. My work includes controlling vehicle body height with magnetorheological dampers and tuning active suspension controllers.</p></div>
+<div lang="zh-CN"><p class="affiliation">盐城工学院 · 汽车工程学院</p>
+<p class="bio">我研究如何通过悬架控制，在改善乘坐舒适性的同时保持轮胎与路面的良好接触。主要工作包括利用磁流变减振器调节车身高度，以及优化主动悬架控制器参数。</p></div>
+<div class="links"><a class="email" href="mailto:lizh@ycit.edu.cn">lizh@ycit.edu.cn</a><a href="https://orcid.org/0009-0005-6022-3913">ORCID ↗</a><a href="https://auto.ycit.edu.cn/"><span lang="en">School</span><span lang="zh-CN">学院网站</span> ↗</a></div>
+</div>
+<figure>
+<svg viewBox="0 0 440 345" role="img" aria-label="Quarter-car model with a suspension spring and a damper between the body and wheel, and a tyre spring below the wheel">
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#cadbd6" stroke-width=".7" fill="none"/></pattern>
+<pattern id="road" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#668681" stroke-width="1.2"/></pattern>
+</defs>
+<path fill="url(#grid)" d="M0 0H440V345H0z"/>
+<g stroke="#12384c" stroke-width="2.5" fill="none" stroke-linejoin="round">
+<rect x="98" y="37" width="244" height="54" rx="4" fill="#12384c"/>
+<path d="M161 91v14l-19 7 38 11-38 11 38 11-38 11 38 11-19 7v19"/>
+<path d="M279 91v48m-17 0h34m-38-21v48h42v-48m-21 48v27" stroke="#007873" stroke-width="3.5"/>
+<rect x="119" y="193" width="202" height="37" rx="4" fill="#fbfbf8"/>
+<path d="M220 230v12l-17 6 34 10-34 10 34 10-17 5v16"/>
+<path d="M108 299h224"/><path d="M108 300h224v12H108z" fill="url(#road)" stroke="none"/>
+</g>
+<g font-family="Georgia,serif" font-size="21" font-style="italic" fill="#12384c" text-anchor="middle">
+<text x="220" y="70" fill="white">mₛ</text><text x="220" y="218">mᵤ</text>
+<text x="116" y="144">kₛ</text><text x="326" y="144" fill="#006967">cₛ</text><text x="176" y="269">kₜ</text>
+</g></svg>
+<figcaption><span lang="en">Fig. 01 &nbsp; / &nbsp; Quarter-car suspension model</span><span lang="zh-CN">图 01 &nbsp; / &nbsp; 四分之一车辆悬架模型</span></figcaption>
+</figure>
+</div>
+<section id="research">
+<h2><span lang="en">Research interests</span><span lang="zh-CN">研究方向</span></h2>
+<div class="grid">
+<article><span class="number">01</span><div lang="en"><h3>Magnetorheological dampers</h3><p>How piston motion and coil current shape the force–velocity hysteresis of a damper.</p></div><div lang="zh-CN"><h3>磁流变减振器</h3><p>研究活塞运动和励磁电流对减振器阻尼力–速度滞环的影响。</p></div></article>
+<article><span class="number">02</span><div lang="en"><h3>Suspension control</h3><p>How different damping forces in compression and rebound can raise or lower the vehicle body.</p></div><div lang="zh-CN"><h3>悬架控制</h3><p>研究如何利用压缩与伸张行程的阻尼力差异调节车身高度。</p></div></article>
+<article><span class="number">03</span><div lang="en"><h3>Ride comfort</h3><p>How controller tuning affects body acceleration, tyre loads and available suspension travel.</p></div><div lang="zh-CN"><h3>乘坐舒适性</h3><p>分析控制器参数对车身加速度、轮胎载荷和悬架可用行程的影响。</p></div></article>
+</div>
+</section>
+<section id="publications">
+<h2><span lang="en">Selected publications</span><span lang="zh-CN">代表论文</span></h2>
+<a class="paper" href="https://doi.org/10.1177/14644193261479215"><span class="number">01</span><span><strong>Research on linear quadratic regulator control strategy for active suspensions based on improved multi-objective coati optimisation algorithm</strong><small>Proceedings of the Institution of Mechanical Engineers, Part K: Journal of Multi-body Dynamics</small></span><span class="number">DOI ↗</span></a>
+<a class="paper" href="https://doi.org/10.1177/10775463251412297"><span class="number">02</span><span><strong>Study on vehicle body height control using magnetorheological dampers</strong><small>Journal of Vibration and Control</small></span><span class="number">DOI ↗</span></a>
+</section>
+</main>
+<footer><span>Zhihong Li · <span lang="en">Yancheng, Jiangsu, China</span><span lang="zh-CN">中国江苏盐城</span></span><a href="mailto:lizh@ycit.edu.cn">lizh@ycit.edu.cn</a></footer>
+<script>
+const toggle=document.getElementById('language');
+toggle.hidden=false;
+toggle.onclick=()=>{
+ const chinese=document.documentElement.lang==='en';
+ document.documentElement.lang=chinese?'zh-CN':'en';
+ toggle.textContent=chinese?'English':'中文';
+ document.title=chinese?'李智宏 | 车辆动力学与控制':'Zhihong Li 李智宏 | Vehicle Dynamics & Control';
+};
+</script>
+</body>
+</html>
